@@ -1,0 +1,380 @@
+{
+  "eval_set_id": "TokyoAugust",
+  "name": "TokyoAugust",
+  "eval_cases": [
+    {
+      "eval_id": "YokyoAugust",
+      "conversation": [],
+      "session_input": {
+        "app_name": "travel_advisor_agent",
+        "user_id": "user"
+      },
+      "creation_timestamp": 1762087477.1904023
+    },
+    {
+      "eval_id": "casec1252e",
+      "conversation": [],
+      "session_input": {
+        "app_name": "travel_advisor_agent",
+        "user_id": "user"
+      },
+      "creation_timestamp": 1762087612.4668996
+    },
+    {
+      "eval_id": "mangwon",
+      "conversation": [
+        {
+          "invocation_id": "e-ed2e248d-6406-49c0-b260-d5c8244c43c6",
+          "user_content": {
+            "parts": [
+              {
+                "text": "내일 망원동 날씨\n"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "내일 망원동의 날씨는 부분적으로 구름이 끼어 있고, 기온은 22°C로 예상됩니다. 습도는 65%로 약간 습할 수 있으며, 바람은 시속 12 km로 부드럽게 불 것입니다. 대체로 온화한 날씨로, 종종 구름이 낄 것으로 예상됩니다. 여행 계획에 참고하시기 바랍니다!"
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {
+            "invocation_events": [
+              {
+                "author": "TravelAdvisorAgent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_call": {
+                        "id": "call_6IOfqER3lS2jxwrjC290NjxB",
+                        "args": {
+                          "location": "망원동"
+                        },
+                        "name": "get_weather"
+                      }
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "TravelAdvisorAgent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_response": {
+                        "id": "call_6IOfqER3lS2jxwrjC290NjxB",
+                        "name": "get_weather",
+                        "response": {
+                          "location": "망원동",
+                          "temperature": "22°C",
+                          "condition": "Partly cloudy",
+                          "humidity": "65%",
+                          "wind": "12 km/h",
+                          "forecast": "Mild weather with occasional clouds expected throughout the day"
+                        }
+                      }
+                    }
+                  ],
+                  "role": "user"
+                }
+              }
+            ]
+          },
+          "creation_timestamp": 1762088019.622343
+        }
+      ],
+      "session_input": {
+        "app_name": "travel_advisor_agent",
+        "user_id": "user"
+      },
+      "creation_timestamp": 1762088033.784
+    },
+    {
+      "eval_id": "mangwon-2",
+      "conversation": [
+        {
+          "invocation_id": "e-0d678caa-4881-4d5f-ac89-95dd4670a706",
+          "user_content": {
+            "parts": [
+              {
+                "text": "내일 망원동 날씨\n"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "내일 망원동의 날씨는 다음과 같습니다:\n- **기온**: 22°C\n- **기상 상태**: 구름 조금\n- **습도**: 65%\n- **바람**: 12 km/h\n\n전반적으로 구름이 끼는 온화한 날씨가 예상됩니다. 즐거운 하루 보내세요!"
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {
+            "invocation_events": [
+              {
+                "author": "TravelAdvisorAgent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_call": {
+                        "id": "call_XK6Zoqz1TaIhKPJGGrxyJ4cN",
+                        "args": {
+                          "location": "망원동"
+                        },
+                        "name": "get_weather"
+                      }
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "TravelAdvisorAgent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_response": {
+                        "id": "call_XK6Zoqz1TaIhKPJGGrxyJ4cN",
+                        "name": "get_weather",
+                        "response": {
+                          "location": "망원동",
+                          "temperature": "22°C",
+                          "condition": "Partly cloudy",
+                          "humidity": "65%",
+                          "wind": "12 km/h",
+                          "forecast": "Mild weather with occasional clouds expected throughout the day"
+                        }
+                      }
+                    }
+                  ],
+                  "role": "user"
+                }
+              }
+            ]
+          },
+          "creation_timestamp": 1762088037.975096
+        },
+        {
+          "invocation_id": "e-193a7fbb-0df6-4d25-a3f3-d3a7d538c348",
+          "user_content": {
+            "parts": [
+              {
+                "text": "내일 망원 놀러가고싶어"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "망원동에서 즐길 수 있는 몇 가지 주요 명소를 소개합니다:\n\n1. **City Center**\n   - **타입**: 도심 지역\n   - **평점**: 4.2\n   - **설명**: 주요 도심 지역으로 다양한 상점과 카페가 있습니다.\n\n2. **Historical Museum**\n   - **타입**: 박물관\n   - **평점**: 4.3\n   - **설명**: 지역 역사와 문화를 탐방할 수 있는 곳입니다.\n\n3. **Central Park**\n   - **타입**: 공원\n   - **평점**: 4.1\n   - **설명**: 주요 공공 공원으로 산책과 휴식에 좋은 장소입니다.\n\n4. **Old Town**\n   - **타입**: 전통적인 구역\n   - **평점**: 4.4\n   - **설명**: 전통 건축물로 가득 찬 역사적인 구역입니다.\n\n5. **Local Market**\n   - **타입**: 시장\n   - **평점**: 4.0\n   - **설명**: 전통적인 현지 시장으로 다양한 먹거리와 상품을 만날 수 있습니다.\n\n이 명소들을 방문하면서 망원동의 분위기를 만끽해 보세요!"
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {
+            "invocation_events": [
+              {
+                "author": "TravelAdvisorAgent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_call": {
+                        "id": "call_oiqSVHsXaNfhkmDN9AfRtVCs",
+                        "args": {
+                          "location": "망원동",
+                          "category": "all"
+                        },
+                        "name": "get_local_attractions"
+                      }
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "TravelAdvisorAgent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_response": {
+                        "id": "call_oiqSVHsXaNfhkmDN9AfRtVCs",
+                        "name": "get_local_attractions",
+                        "response": {
+                          "location": "망원동",
+                          "category": "all",
+                          "attractions": [
+                            {
+                              "name": "City Center",
+                              "type": "area",
+                              "rating": 4.2,
+                              "description": "Main downtown area"
+                            },
+                            {
+                              "name": "Historical Museum",
+                              "type": "museum",
+                              "rating": 4.3,
+                              "description": "Local history and culture"
+                            },
+                            {
+                              "name": "Central Park",
+                              "type": "park",
+                              "rating": 4.1,
+                              "description": "Main public park"
+                            },
+                            {
+                              "name": "Old Town",
+                              "type": "district",
+                              "rating": 4.4,
+                              "description": "Historic district with traditional architecture"
+                            },
+                            {
+                              "name": "Local Market",
+                              "type": "market",
+                              "rating": 4.0,
+                              "description": "Traditional local marketplace"
+                            }
+                          ],
+                          "total_count": 5
+                        }
+                      }
+                    }
+                  ],
+                  "role": "user"
+                }
+              }
+            ]
+          },
+          "creation_timestamp": 1762088065.189293
+        },
+        {
+          "invocation_id": "e-ecfe641c-8c4b-4e32-b6f2-b1d756a9714c",
+          "user_content": {
+            "parts": [
+              {
+                "text": "망원놀러갈때 고려해야할걸 다 알려줘야지"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "망원동에서의 여행을 계획하기 위해 고려해야 할 몇 가지 정보를 제공하겠습니다:\n\n### 날씨 정보\n- **기온**: 22°C\n- **기상 상태**: 구름 조금\n- **습도**: 65%\n- **바람**: 12 km/h\n- 구름이 가끔 낄 것으로 예상되며, 전반적으로 온화한 날씨입니다. 따라서 수분 공급과 바람막이 옷을 준비하면 좋습니다.\n\n### 주요 명소\n1. **City Center**\n   - **타입**: 도심 지역\n   - **평점**: 4.2\n   - **설명**: 다양한 상점과 카페가 있는 활기찬 도심 지역입니다.\n\n2. **Historical Museum**\n   - **타입**: 박물관\n   - **평점**: 4.3\n   - **설명**: 지역의 역사와 문화를 탐방할 수 있습니다.\n\n3. **Central Park**\n   - **타입**: 공원\n   - **평점**: 4.1\n   - **설명**: 여유로운 산책과 휴식을 취할 수 있는 공원입니다.\n\n4. **Old Town**\n   - **타입**: 전통적인 구역\n   - **평점**: 4.4\n   - **설명**: 역사적인 매력을 가진 전통 건축물들이 많은 지역입니다.\n\n5. **Local Market**\n   - **타입**: 시장\n   - **평점**: 4.0\n   - **설명**: 다양한 먹거리와 상품을 만날 수 있는 전통 시장입니다.\n\n이 정보를 바탕으로 망원동 여행을 즐겁고 알차게 계획해 보세요! 좋아하는 장소에서 쇼핑하고, 현지 음식을 맛보는 것도 추천합니다."
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {
+            "invocation_events": [
+              {
+                "author": "TravelAdvisorAgent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_call": {
+                        "id": "call_aRHX4FMnIkiFxLYEeLAW0yxu",
+                        "args": {
+                          "location": "망원동"
+                        },
+                        "name": "get_weather"
+                      }
+                    },
+                    {
+                      "function_call": {
+                        "id": "call_PP7eGr8oHHk6k3TVBllBcPQr",
+                        "args": {
+                          "location": "망원동",
+                          "category": "all"
+                        },
+                        "name": "get_local_attractions"
+                      }
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "TravelAdvisorAgent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_response": {
+                        "id": "call_aRHX4FMnIkiFxLYEeLAW0yxu",
+                        "name": "get_weather",
+                        "response": {
+                          "location": "망원동",
+                          "temperature": "22°C",
+                          "condition": "Partly cloudy",
+                          "humidity": "65%",
+                          "wind": "12 km/h",
+                          "forecast": "Mild weather with occasional clouds expected throughout the day"
+                        }
+                      }
+                    },
+                    {
+                      "function_response": {
+                        "id": "call_PP7eGr8oHHk6k3TVBllBcPQr",
+                        "name": "get_local_attractions",
+                        "response": {
+                          "location": "망원동",
+                          "category": "all",
+                          "attractions": [
+                            {
+                              "name": "City Center",
+                              "type": "area",
+                              "rating": 4.2,
+                              "description": "Main downtown area"
+                            },
+                            {
+                              "name": "Historical Museum",
+                              "type": "museum",
+                              "rating": 4.3,
+                              "description": "Local history and culture"
+                            },
+                            {
+                              "name": "Central Park",
+                              "type": "park",
+                              "rating": 4.1,
+                              "description": "Main public park"
+                            },
+                            {
+                              "name": "Old Town",
+                              "type": "district",
+                              "rating": 4.4,
+                              "description": "Historic district with traditional architecture"
+                            },
+                            {
+                              "name": "Local Market",
+                              "type": "market",
+                              "rating": 4.0,
+                              "description": "Traditional local marketplace"
+                            }
+                          ],
+                          "total_count": 5
+                        }
+                      }
+                    }
+                  ],
+                  "role": "user"
+                }
+              }
+            ]
+          },
+          "creation_timestamp": 1762088077.406065
+        }
+      ],
+      "session_input": {
+        "app_name": "travel_advisor_agent",
+        "user_id": "user"
+      },
+      "creation_timestamp": 1762088085.6948974
+    }
+  ],
+  "creation_timestamp": 1762087453.0130272
+}
